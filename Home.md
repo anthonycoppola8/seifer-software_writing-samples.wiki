@@ -7,7 +7,7 @@
 
 This wiki is for users who: 
 
-* are getting started with SEIFER, and
+* are getting started with using SEIFER, and
 * wish to achieve advanced outcomes with SEIFER.
 
 See the sidebar on the right side for links to guide you through your experience. 

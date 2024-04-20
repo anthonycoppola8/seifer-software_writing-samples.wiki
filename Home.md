@@ -5,7 +5,7 @@
 
 # **Welcome to the SEIFER Software wiki!**
 
-This wiki is for users of SEIFER who: 
+This wiki is for users who: 
 
 * are getting started with SEIFER, and
 * wish to achieve advanced outcomes with SEIFER.

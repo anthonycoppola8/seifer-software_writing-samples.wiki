@@ -11,13 +11,13 @@ There are three types of customizations. They are:
 ## **What are Physical and Vocal Customizations?**
 
 
-Got photos, videos, and audio files of an ex that you are refusing to delete? You can upload them into SEIFER to automatically form the refined average from the total files and generate a hyper-realistic talking head of your ex. Uploaded files shape a persona’s appearance, animations, voice, and speech patterns so that you can start a conversation as if it's a real video call.
+Physical and vocal customizations allow you to shape the appearance and voice of your A.I.-generated ex. Got photos, videos, and audio files of an ex that you are refusing to delete? You can upload them into SEIFER to automatically form the refined average from the total files. Uploaded files shape a persona’s appearance, animations, voice, and speech patterns so that you can start a conversation as if it's a real video call.
 
 See Add Physical and Vocal Data in this guide to learn how to upload your data into SEIFER.
 
 ## **What are Intellectual Customizations?**
 
-SEIFER lets you add intellectual data into a knowledge base to generate a realistic copy of your ex's subconscious mind for deeper, more personal conversations. The greater the depth of information you share with SEIFER, the more realistic of a mind you create. 
+SEIFER lets you add intellectual information into a knowledge base to generate a realistic copy of your ex's subconscious mind for deeper, more personal conversations. The greater the depth of information you share with SEIFER, the more realistic of a mind you create. 
 
 SEIFER also automatically adds to its subconscious mind with each conversation it has with you using its continuous learning feature.
 

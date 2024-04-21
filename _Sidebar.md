@@ -1,7 +1,7 @@
 # Table of Contents
 **User Guide**
 1. [What is SEIFER Software?](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/What-is-SEIFER-Software%3F#what-is-seifer-software)
-2. Understand Your Inputs in SEIFER
+2. [Understand Customization in SEIFER](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Understand-Customization-in-SEIFER#understand-customization-in-seifer)
 3. [Customizing with Files](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-with-Files#customizing-with-files)
 4. Customizing SEIFER's Mind
 5. Having Conversations

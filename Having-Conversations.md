@@ -18,7 +18,7 @@ You can have a conversation with your persona at any stage of customization. Fol
 
 ![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/98b2f1cc-cea8-4148-88a9-20b48cd2d0ac)
 
-2. Select **Enable Microphone on the right to give SEIFER permission to access your microphone.
+2. Select **Enable Microphone** on the right to give SEIFER permission to access your microphone.
 3. (Optional) Select **Enable Camera** on the right to give SEIFER permission to access your webcam and allow your persona to study your body language.
 4. Select **Start Conversation** below your persona's head. Your persona will animate and begin speaking.
 

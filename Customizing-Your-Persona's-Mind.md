@@ -1,16 +1,17 @@
 # **Customizing Your Persona's Mind**
 
-You need to customize your persona's mind so that they feel like you are talking to the actual person (that you have in mind). This sounds complicated. But don't worry! Refinement, or perfecting your persona incrementally, is part of the journey. If you have basic writing skills and some knowledge of your ex, SEIFER makes it easy to start shaping the mind of your persona with its base emotional intelligence and A.I. Keep reading to learn how to access the mind, the types of intellectual categories, and strategies you can employ for each category.
+You need to customize your persona's mind so that they feel like you are talking to the actual person (that you have in mind). This sounds complicated. But don't worry! Refinement, or perfecting your persona in increments, is part of the experience. If you have basic writing skills and some memories of your ex, SEIFER makes it easy to start shaping the mind of your persona with its base emotional intelligence and A.I. Keep reading to learn how to access the mind and strategies you can employ in populating your persona's mind.
 
 As mentioned, to successfully customize your persona's mind, you will need: 
-* Knowledge of your ex 
+* Knowledge of past events with and about your ex 
 * Basic writing skills
 
 In this article:
-How to Write Your Persona's Mind
-* Accessing the Writer Interface
-* Selecting an Intellectual Category
-* Writing Strategies for Each Category
+* [How to Write Your Persona's Mind](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona%27s-Mind/_edit#how-to-write-your-personas-mind)
+    * [Accessing the Writer Interface](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona%27s-Mind/_edit#accessing-the-writing-interface)
+    * [Writing Strategy](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona%27s-Mind/_edit#writing-strategies-for-each-category)
+        * [Memories](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona%27s-Mind/_edit#memories)
+            * [MEMORIES EXAMPLE](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona%27s-Mind/_edit#memories-example)
 
 ## **How to Write Your Persona's Mind**
 
@@ -23,26 +24,22 @@ Follow these steps to access the writing interface:
 1. From the user interface, select **Customization** in the **Menu**.
 2. Under **Customization**, select **Intellectual**.
 
-![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/a2825aef-73b0-4148-88ca-94c30f7b83d9)
+The writing interface will appear:
+
+![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/a052e1c2-7666-4d1a-b257-38167f6db612)
 
 
-### **The Intellectual Categories**
+### **Writing Strategy**
 
-Once you are in the writer interface, a group of intellectual categories will appear like the following:
-
-![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/36a388db-ea01-42a3-a458-94c90fad738b)
-
-Each category represents a part of your persona's mind that you can edit. Each category contains restrictions on the type of content that can be learned.
-
-### **Writing Strategies for Each Category**
-
-For successful customization, you must employ a different strategy to each intellectual category. **NOTE: Do not worry about grammar and syntax. Worry about content. SEIFER is intelligent enough to know what you are trying to say.**
+SEIFER makes it easy to write your persona's mind by having you focus on memories, or past events, using a simple prompt. For successful customization of your persona's mind, you must detail past memories, or events, associated with your ex. **NOTE: Do not worry about grammar and syntax. Worry about content. SEIFER is intelligent enough to know what you are trying to say.**
 
 #### Memories
 
-Memories are the most important category. Past events define who we are today. The same applies in SEIFER. Dig into your memory and describe the memories you shared with your ex. 
+Past events define who we are today. The same applies in SEIFER. Dig into your memory and describe the memories you shared with your ex. If you have knowledge of past events that occurred to your ex, but you were not involved, then include those, too.
 
-In the prompt, there are three areas you must fill in for each individual memory:
+To further shape your persona's mind, SEIFER intelligently makes inferences from every noun and adjective you write to automatically contribute to your persona's personality. For example, if you write a memory about attending a sporting event and state that your ex was "skilled hockey player in her own right," SEIFER will learn that information _independent of the memory being told_.
+
+In the prompt, there are four areas you can fill in for each individual memory:
 * EVENT
 * SUMMARY
 * EMOTIONS EXPERIENCED
@@ -54,22 +51,11 @@ See the following example of a single memory with enough content:
 
 ![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/767e271b-6db9-4c29-817a-45253b66543d)
 
-If you want your persona to know about this memory in great depth, so that they can talk about it in greater detail, you will want to include many more details in the summary area.
+If you want your persona to know about this memory in great depth, so that they can talk about it in greater detail, you will want to include many more details in the summary area. If you are struggling, consider using the five senses as a guide to provide a greater portrait of the event. 
 
 In the **Significance** area, there are three acceptable options: **HIGH**, **MEDIUM**, and **LOW**. If proposing to your partner is one of greatest memories you shared together, then type **HIGH**. If nothing is provided in this area, then SEIFER will assume the significance is **LOW**. 
  
-#### Passions
 
-##### PASSIONS EXAMPLE
-#### Interests
-
-##### INTERESTS EXAMPLE
-#### Favorites
-##### FAVORITES EXAMPLE
-#### Fears
-##### FEARS EXAMPLE
-#### Dreams
-##### DREAMS EXAMPLE
 
 
 

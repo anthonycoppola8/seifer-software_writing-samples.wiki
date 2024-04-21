@@ -4,5 +4,5 @@
 2. [Understand Customization in SEIFER](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Understand-Customization-in-SEIFER#understand-customization-in-seifer)
 3. [Customizing with Files](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-with-Files#customizing-with-files)
 4. [Customizing Your Persona's Mind](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#customizing-your-personas-mind)
-5. Having Conversations
+5. [Having Conversations](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Having-Conversations#having-conversations)
 6. The SEIFER Glossary

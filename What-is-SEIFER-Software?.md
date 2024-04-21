@@ -6,7 +6,7 @@ SEIFER has two core features that you, the user, interact with:
 1. Customization
 1. Conversations
 
-Your inputs, or customization items, shape the appearance, animations, voice, speech patterns, and subconscious mind of your digital ex, or "persona." With each input you make, you refine the persona to match your ex until they are indistinguishable from the real thing during conversations. Through conversations, you interact with your persona to achieve the simulation of the continuation of your relationship, taking it in whichever direction you want.
+Your inputs, or customization items, shape the appearance, animations, voice, speech patterns, and subconscious mind of your digital ex, or "persona." With each input you make, you refine your persona to match your ex until they are indistinguishable from the real thing during conversations. Through conversations, you interact with your persona to achieve the simulation of the continuation of your relationship, taking it in any direction you want.
 
 See also:
 Customizing with Files

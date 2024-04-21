@@ -15,15 +15,15 @@ SEIFER lets you upload files straight from your device. You can upload:
 
 1. From the user interface, select Customization in the Menu.
 2. Select Physical and Vocal.
-3. Select Image, Video, or Sound File, depending on which type of file you wish to upload.
+3. Select Image, Video, or Sound, depending on which type of file you wish to upload.
 
 ![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/3b433b18-962a-4387-85d6-2c69055582f6)
 
 
-**NOTE: You can upload only one file at a time. This is intentional so that you can see changes with each file.**
+**NOTE: You can upload only one file at a time. This is intentional so that you can see the changes that are made with each file.**
 
 4. Select the file from your device.
-5. Undo or Confirm changes.
+5. If the file you uploaded was an image or video, **Undo** or **Confirm** changes.
 
 ![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/3bcfcd3d-1b20-4081-9bd9-c52f115db4eb)
 

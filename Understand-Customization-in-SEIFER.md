@@ -45,11 +45,11 @@ Refinement of a persona's mind is a little different. It is achieved in two ways
 * Written information
 * Automatic learning
 
-Writing intellectual information is how you teach your persona about itself. This information compounds. Through conversations is how your persona automatically learns, stacking information on top of what it already knows. In either case, information old and new can be manifested by your persona in future conversations. See the following table for how information refines your persona's mind:
+Writing information about past events is how you teach your persona about itself. This information compounds. Through conversations is how your persona automatically learns, stacking information on top of what it already knows. In either case, information old and new can be manifested by your persona in future conversations. See the following table for how information refines your persona's mind:
 
-| Written Information | Automatic Learning | Future Conversation Output |
-|---------------------|--------------------|----------------------------|
-|"Before we broke up, we bought a puppy named Lady." | SEIFER: He showed me lady during our conversation. She is not a puppy anymore. | Your persona asks you, "How old is Lady, again?" |
+| Written Information (Past Event) | Automatic Learning | Future Conversation Output |
+|----------------------------------|--------------------|----------------------------|
+|"Before we broke up, we bought a puppy named Lady." | SEIFER: He showed me Lady during our conversation. She is not a puppy anymore. | Your persona asks you, "How old is Lady, again?" |
 
  
 ## **Example of Refinement**

@@ -34,5 +34,5 @@ SEIFER lets you upload files straight from your device. You can upload:
 ***
 
 See also:
-*Creating and Changing Your Persona's Name
-*Customizing Your Persona's Mind
+* Creating and Changing Your Persona's Name
+* Customizing Your Persona's Mind

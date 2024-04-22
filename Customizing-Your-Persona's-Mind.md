@@ -53,7 +53,7 @@ In the prompt, there are four areas you can fill in for each individual memory:
 * EMOTIONS EXPERIENCED
 * SIGNIFICANCE
 
-**NOTE: SEIFER saves all your changes automatically.
+> NOTE: SEIFER saves all your changes automatically.
 
 ***
 

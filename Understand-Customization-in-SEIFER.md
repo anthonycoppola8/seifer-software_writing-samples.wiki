@@ -27,7 +27,7 @@ See the following table to understand how your digital files, knowledge, and bas
 
 Each added input compounds, meaning refinement of your persona. See the following tables to see  appearance and animations, and voice and speech patterns to understand this concept:
 
-### **Images and Videos Refine Appearance and Animations**
+### **Table: Refinement of Appearance and Animations**
 
 | Upload Order | Input | Appearance and Animation |
 |:--------------:|-------|--------------------------|
@@ -35,7 +35,7 @@ Each added input compounds, meaning refinement of your persona. See the followin
 |2| Image B | Average of Image A & B|
 |3| Video A | Average of Image A and B, and Video A|
 
-### **Videos and Sound Files Refine Voice and Speech Patterns**
+### **Table: Refinement of Voice and Speech Patterns**
 
 | Upload Order | Input | Voice and Speech Patterns |
 |:--------------:|-------|--------------------------|

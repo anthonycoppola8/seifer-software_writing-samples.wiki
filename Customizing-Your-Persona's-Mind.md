@@ -39,7 +39,13 @@ SEIFER makes it easy to write your persona's mind by having you focus on memorie
 
 Past events define who we are today. The same applies in SEIFER. Dig into your memory and describe the memories you shared with your ex. If you have knowledge of past events that occurred to your ex, but you were not involved, then include those, too.
 
-To further shape your persona's mind, SEIFER intelligently makes inferences from every noun and adjective you write to automatically contribute to your persona's personality. For example, if you write a memory about attending a sporting event and state that your ex was "skilled hockey player in her own right," SEIFER will learn that information _independent of the memory being told_.
+To further shape your persona's mind, SEIFER intelligently makes inferences from every noun, adjective, and verb you write to automatically contribute to your persona's personality. In other words, SEIFER may interpret certain words as "keywords." For example, if you write a memory about attending a hockey game with your ex and state that your ex "loved hockey because she played when she was in high school," SEIFER may take the following words:
+
+* loved hockey,
+* played [hockey],
+* ... in high school 
+
+SEIFER may take these words and apply them to your persona's personality _independent of the memory being told_ to create even more realistic, personalized conversations for you.
 
 In the prompt, there are four areas you can fill in for each individual memory:
 * EVENT
@@ -53,11 +59,11 @@ In the prompt, there are four areas you can fill in for each individual memory:
 
 ## **Writing Example**
 
-See the following example of a well-rounded written memory in which all the four areas are filled in:
+See the following example of a well-rounded written memory in which all four areas are filled in:
 
 ![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/767e271b-6db9-4c29-817a-45253b66543d)
 
-If you want your persona to know about this memory in great depth, so that they can talk about it in greater detail, you will want to include many more details in the summary area. If you are struggling, consider using the five senses as a guide to provide a greater portrait of the event. 
+If you want your persona to know about this memory in depth, so that you can talk about it to them in greater detail, you will want to include many more details in the summary area. If you are struggling, a good trick is to use the five senses as a guide to provide a greater portrait of the event. Another good trick is to use backstory, provided context to the memory. Why was the event experienced? What elements of the past led to this moment or influenced it to happen?
 
 In the **Significance** area, there are three acceptable options: **HIGH**, **MEDIUM**, and **LOW**. If proposing to your partner is one of greatest memories you shared together, then type **HIGH**. If nothing is provided in this area, then SEIFER will assume the significance is **LOW**. 
  

@@ -35,7 +35,7 @@ The writing interface will appear:
 
 SEIFER makes it easy to write your persona's mind by having you focus on memories, or past events, using a simple prompt. For successful customization of your persona's mind, you must detail past memories, or events, associated with your ex. **NOTE: Do not worry about grammar and syntax. Worry about content. SEIFER is intelligent enough to know what you are trying to say.**
 
-#### Memories
+#### Use Memories
 
 Past events define who we are today. The same applies in SEIFER. Dig into your memory and describe the memories you shared with your ex. If you have knowledge of past events that occurred to your ex, but you were not involved, then include those, too.
 

@@ -69,7 +69,7 @@ Note that the persona in this example, before refinement, had only three total f
 
 See also:
 * [Customizing with Files](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-with-Files#customizing-with-files)
-* Customizing My Persona's Mind
+* [Customizing Your Persona's Mind](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#customizing-your-personas-mind)
 
  
 

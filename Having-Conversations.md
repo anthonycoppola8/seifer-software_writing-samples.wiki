@@ -26,6 +26,8 @@ You can have a conversation with your persona at any stage of customization. Fol
 
 At any point during a conversation, select **End Conversation** where **Start Conversation** was previously.
 
+***
+
 After having a conversation, you may wish to make further changes in their customizations to achieve perfection through refinement. See the following:
 
 * [Understand Customization in SEIFER](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Understand-Customization-in-SEIFER#understand-customization-in-seifer) (to learn more about refinement)

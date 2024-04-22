@@ -8,10 +8,10 @@ As mentioned, to successfully customize your persona's mind, you will need:
 
 In this article:
 * [How to Write Your Persona's Mind](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#how-to-write-your-personas-mind)
-    * [Accessing the Writer Interface](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona%27s-Mind/_edit#accessing-the-writing-interface)
-    * [Writing Strategy](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona%27s-Mind/_edit#writing-strategies-for-each-category)
-        * [Memories](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona%27s-Mind/_edit#memories)
-            * [MEMORIES EXAMPLE](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona%27s-Mind/_edit#memories-example)
+    * [Accessing the Writing Interface](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#accessing-the-writing-interface)
+    * [Writing Strategy](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#writing-strategy)
+        * [Memories](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#memories)
+    * [Writing Example](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#writing-example)
 
 *** 
 
@@ -47,7 +47,7 @@ In the prompt, there are four areas you can fill in for each individual memory:
 * EMOTIONS EXPERIENCED
 * SIGNIFICANCE
 
-See the following example of a single memory with enough content:
+***
 
 ## **Writing Example**
 

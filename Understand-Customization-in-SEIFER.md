@@ -6,7 +6,7 @@ If you wish to create your ex as a persona, an A.I.-powered, digital version, yo
 
 ## **Inputs Required**
 
-To successfully customize in SEIFER, you will need:
+To successfully customize in SEIFER, you must have:
 
 * Digital files (any type of image, video, and/or sound files)
 * Memories of and/or shared with your ex

@@ -2,6 +2,11 @@
 
 SEIFER is an (fictitious) application software that lets you integrate your personal files and information with artificial intelligence (A.I.) to recreate and chat with an ex-partner — as though they’re still with you. Equipped with high emotional intelligence, SEIFER is transforming the way people manage a broken heart.
 
+![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/4f8c8554-0736-4d27-9ff6-13242cd256c6)
+
+
+## **Two Core Features**
+
 SEIFER has two core features that you, the user, interacts with:
 1. Customization
 1. Conversations

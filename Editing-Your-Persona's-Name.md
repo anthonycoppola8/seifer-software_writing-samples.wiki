@@ -6,15 +6,21 @@ Like any person, your persona's name is important to them. Keep reading to learn
 
 ## **Significance of Your Persona's Name**
 
-Your persona's name defines the following:
-* The name the profile will be saved as
-* The name your persona, or SEIFER, will learn and identify with in conversations
+Your persona's name is important for two reasons:
+* It becomes the name of your saved profile
 
-When you edit your persona's name, you are also renaming the profile. This is good because you can find it easily later. 
+_What this means_: When you edit your persona's name, you are also renaming the profile. This is good because you can find it easily later.
 
-At the same time, SEIFER is learning the name and identifying your persona with it. In other words, when you have your next conversation after changing your persona's name and you call your persona by their old name, they may give you a confused glance! In order to have a relationship simulation that feels natural, write the name that you used to call your ex in everyday conversation. Last names are unnecessary.
+* Your persona learns and identifies with this name in conversations
 
->NOTE: You can only use letters and are limited to 30 characters.
+_What this means_: When you have your next conversation after changing your persona's name and you call your persona by their old name, they may give you a confused glance! 
+
+>TIP: To have a relationship simulation that feels natural, write the name that you used to call your ex in everyday conversation. 
+
+>NOTE: You can only use letters for your persona’s name and are limited to 30 characters.
+ 
+>NOTE: The name you enter saves automatically and the learning effect in your persona is instant.
+
 
 ***
 

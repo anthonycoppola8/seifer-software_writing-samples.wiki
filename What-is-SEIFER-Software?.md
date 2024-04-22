@@ -23,7 +23,9 @@ Your inputs, or customization items, shape the appearance and animations, voice 
 If you are brand new to SEIFER, learn about customization here before beginning:
 * [Understand Customization in SEIFER](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Understand-Customization-in-SEIFER#understand-customization-in-seifer)
 
-For customization procedures and having conversations, see: 
+For customizing tips and procedures, see: 
 * [Customizing with Files](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-with-Files#customizing-with-files)
 * [Customizing Your Persona's Mind](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#customizing-your-personas-mind)
+
+For carrying out conversations, see:
 * [Having Conversations](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Having-Conversations#having-conversations)

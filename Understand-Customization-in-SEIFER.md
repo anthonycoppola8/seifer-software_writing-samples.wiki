@@ -4,7 +4,7 @@ If you wish to create your ex as a persona, an A.I.-powered, digital version, yo
 
 ***
 
-## **What You'll Need**
+## **Your Inputs**
 
 To successfully customize in SEIFER, you will need:
 

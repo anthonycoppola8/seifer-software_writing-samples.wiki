@@ -13,7 +13,9 @@ See the following terms and their definitions used across SEIFER documentation a
 **intellectual information**: any information you write to customize your persona's mind
 
 
-**persona**: represents a single profile in SEIFER which you create to represent an ex
+**persona**: represents a single profile in SEIFER which is created to represent the digital, A.I.-powered version of the user's ex
 
 
 **refinement**: the process of averaging all the customization inputs that you upload and write
+
+***

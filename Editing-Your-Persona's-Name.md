@@ -2,6 +2,8 @@
 
 Like any person, your persona's name is important to them. Keep reading to learn what your persona's name means in SEIFER and how to give your persona one.
 
+***
+
 ## **What's in the Name?**
 
 Your persona's name defines the following:
@@ -13,6 +15,8 @@ When you edit your persona's name, you are also renaming the profile. This is go
 At the same time, SEIFER is learning the name and identifying your persona with it. In other words, when you have your next conversation after changing your persona's name and you call your persona by their old name, they may give you a confused glance! In order to have a relationship simulation that feels natural, write the name that you used to call your ex in everyday conversation. Last names are unnecessary.
 
 **NOTE: You can only use letters and are limited to 30 characters.**
+
+***
 
 ## **Writing the Name**
 

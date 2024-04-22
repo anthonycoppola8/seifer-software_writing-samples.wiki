@@ -15,11 +15,11 @@ To successfully customize in SEIFER, you will need:
 See the following table to understand how your digital files, knowledge, and basic writing skills translate to customization:
 
 
-| Customization Type | Input Required |
+| Customization Type | Inputs Required |
 |--------------------|------------|
 | Appearance and Animations| Images and Video files|
 | Voice and Speech Patterns| Video and Sound files|
-| Mind | Knowledge and Written information|
+| Mind | Written information|
 
 ***
 

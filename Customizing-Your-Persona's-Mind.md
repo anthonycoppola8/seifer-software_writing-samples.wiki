@@ -10,7 +10,7 @@ In this article:
 * [How to Write Your Persona's Mind](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#how-to-write-your-personas-mind)
     * [Accessing the Writing Interface](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#accessing-the-writing-interface)
     * [Writing Strategy](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#writing-strategy)
-        * [Memories](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#memories)
+        * [Use Memories](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#use-memories)
     * [Writing Example](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#writing-example)
 
 *** 

@@ -47,9 +47,13 @@ In the prompt, there are four areas you can fill in for each individual memory:
 * EMOTIONS EXPERIENCED
 * SIGNIFICANCE
 
+**NOTE: SEIFER saves all your changes automatically.
+
 ***
 
 ## **Writing Example**
+
+See the following example of a well-rounded memory written where all the four areas are filled in:
 
 ![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/767e271b-6db9-4c29-817a-45253b66543d)
 

@@ -20,6 +20,8 @@
         * [Accessing the Writing Interface]( https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#accessing-the-writing-interface)
         * [Writing Strategy]( https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#writing-strategy)
             * [Use Memories]( https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#use-memories)
+            * [Use Descriptive Nouns, Adjectives, and Verbs](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#use-descriptive-nouns-adjectives-and-verbs)
+            * [Address Each Prompt](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#address-each-prompt)
     * [Writing Example](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#writing-example)
 6. [Having Conversations](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Having-Conversations#having-conversations)
     * [Begin a Conversation](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Having-Conversations#begin-a-conversation)

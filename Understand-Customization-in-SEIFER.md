@@ -55,7 +55,7 @@ Refinement of a persona's mind is a little different. It is achieved in two ways
 * Written information
 * Automatic learning
 
-Writing information about past events is how you teach your persona about itself. This information compounds. Through conversations is how your persona automatically learns, stacking information on top of what it already knows. In either case, information old and new can be manifested by your persona in future conversations. 
+Writing information about past events is how you teach your persona about itself. This information "stacks." Through conversations is how your persona automatically learns, stacking information on top of what it already knows. In either case, information old and new can be manifested by your persona in future conversations. 
 
 ### **Table: New Information Influences Future Conversations**
 

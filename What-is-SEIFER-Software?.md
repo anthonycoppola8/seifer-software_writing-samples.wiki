@@ -6,6 +6,8 @@ SEIFER is an (fictitious) application software that lets you integrate your pers
 
 ![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/151a498a-fbf5-4128-b1d4-e052429600b8)
 
+***
+
 ## **Two Core Features**
 
 SEIFER has two core features that you, the user, may interact with:

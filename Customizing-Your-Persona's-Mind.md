@@ -13,6 +13,8 @@ In this article:
         * [Memories](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona%27s-Mind/_edit#memories)
             * [MEMORIES EXAMPLE](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona%27s-Mind/_edit#memories-example)
 
+*** 
+
 ## **How to Write Your Persona's Mind**
 
 Customizing your persona's mind is the same as writing information into your persona's mind. To do this, you need to access the writing interface. From there, you need to select an intellectual category that you wish to edit.
@@ -55,7 +57,7 @@ If you want your persona to know about this memory in great depth, so that they 
 
 In the **Significance** area, there are three acceptable options: **HIGH**, **MEDIUM**, and **LOW**. If proposing to your partner is one of greatest memories you shared together, then type **HIGH**. If nothing is provided in this area, then SEIFER will assume the significance is **LOW**. 
  
-
+***
 
 
 

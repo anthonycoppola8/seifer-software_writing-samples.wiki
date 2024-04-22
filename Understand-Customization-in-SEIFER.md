@@ -2,6 +2,8 @@
 
 If you wish to create your ex as a persona, an A.I.-powered, digital version, you must understand how customization works in SEIFER. You have the power to recreate your ex's appearance and animations, voice and speech patterns, and mind, with the goal of having a relationship simulation that feels as authentic as possible.
 
+***
+
 ## **What You'll Need**
 
 To successfully customize in SEIFER, you will need:
@@ -18,6 +20,8 @@ See the following table to understand how your digital files, knowledge, and bas
 | Appearance and Animations| Images and Video files|
 | Voice and Speech Patterns| Video and Sound files|
 | Mind | Knowledge and Written information|
+
+***
 
 ## **How Your Files Refine** 
 
@@ -51,7 +55,8 @@ Writing information about past events is how you teach your persona about itself
 |----------------------------------|--------------------|----------------------------|
 |"Before we broke up, we bought a puppy named Lady." | SEIFER: He showed me Lady during our conversation. She is not a puppy anymore. | Your persona asks you, "How old is Lady, again?" |
 
- 
+***
+
 ## **Example of Refinement**
 
 The following example shows the before and after of a persona's appearance after uploading one image:
@@ -60,6 +65,7 @@ The following example shows the before and after of a persona's appearance after
 
 Note that the persona in this example, before refinement, had only three total files integrated. This is an example of small sample size, where one added image or video can dramatically refine the persona's appearance. Therefore, the more files that have been added, the less dramatic a change will be. 
 
+***
 
 See also:
 * Customizing with Files

@@ -7,6 +7,8 @@
     * [How Your Persona's Mind Refines](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Understand-Customization-in-SEIFER#how-your-personas-mind-refines)
     * [Example of Refinement](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Understand-Customization-in-SEIFER#example-of-refinement)
 3. [Editing Your Persona's Name](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Editing-Your-Persona's-Name#editing-your-personas-name)
+    * [Significance of Your Persona's Name](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Editing-Your-Persona's-Name#significance-of-your-personas-name)
+    * [Use the Text Box](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Editing-Your-Persona's-Name#use-the-text-box)
 4. [Customizing with Files](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-with-Files#customizing-with-files)
 5. [Customizing Your Persona's Mind](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#customizing-your-personas-mind)
 6. [Having Conversations](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Having-Conversations#having-conversations)

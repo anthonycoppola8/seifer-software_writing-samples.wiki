@@ -1,6 +1,7 @@
 # Table of Contents
 **User Guide**
 1. [What is SEIFER Software?](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/What-is-SEIFER-Software%3F#what-is-seifer-software)
+    * [Two Core Features](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/What-is-SEIFER-Software%3F#two-core-features)
 2. [Understand Customization in SEIFER](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Understand-Customization-in-SEIFER#understand-customization-in-seifer)
     * [Inputs Required](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Understand-Customization-in-SEIFER#inputs-required)
     * [How Your Files Refine](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Understand-Customization-in-SEIFER#how-your-files-refine)

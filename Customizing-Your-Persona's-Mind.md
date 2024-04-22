@@ -65,7 +65,7 @@ See the following example of a well-rounded written memory in which all four are
 
 If you want your persona to know about this memory in depth, so that you can talk about it to them in greater detail, you will want to include many more details in the summary area. If you are struggling, a good trick is to use the five senses as a guide to provide a greater portrait of the event. Another good trick is to use backstory, provided context to the memory. Why was the event experienced? What elements of the past led to this moment or influenced it to happen?
 
-In the **Significance** area, there are three acceptable options: **HIGH**, **MEDIUM**, and **LOW**. If proposing to your partner is one of greatest memories you shared together, then type **HIGH**. If nothing is provided in this area, then SEIFER will assume the significance is **LOW**. 
+In the **Significance** area, there are three acceptable options: **HIGH**, **MEDIUM**, and **LOW**. For example, if proposing to your partner was one of greatest memories you shared together, then type **HIGH**. If nothing is provided in this area, then SEIFER will assume the significance is **LOW**. If the Significance for a memory is marked as HIGH, then that means is your persona will be more likely to bring it up in a conversation than events that are marked as LOW in Significance.  
  
 ***
 

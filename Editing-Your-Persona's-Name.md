@@ -4,7 +4,7 @@ Like any person, your persona's name is important to them. Keep reading to learn
 
 ***
 
-## **What's in the Name?**
+## **Significance of Your Persona's Name**
 
 Your persona's name defines the following:
 * The name the profile will be saved as
@@ -18,9 +18,9 @@ At the same time, SEIFER is learning the name and identifying your persona with 
 
 ***
 
-## **Writing the Name**
+## **Use the Text Box**
 
-The text field to edit your persona's name is located above their head in the user interface. At any time, you can click on it and edit the name. 
+The text box to edit your persona's name is located above their head in the user interface. At any time, you can click on it and edit the name. 
 
 ![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/1c002dc0-72fc-4237-812b-712f838d53f6)
 

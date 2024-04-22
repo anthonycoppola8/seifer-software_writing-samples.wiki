@@ -18,4 +18,6 @@
             * [Use Memories]( https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#use-memories)
     * [Writing Example](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#writing-example)
 6. [Having Conversations](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Having-Conversations#having-conversations)
+    * [Begin a Conversation](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Having-Conversations#begin-a-conversation)
+    * [End a Conversation](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Having-Conversations#end-a-conversation)
 7. [The SEIFER Glossary](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/The-SEIFER-Glossary#the-seifer-glossary)

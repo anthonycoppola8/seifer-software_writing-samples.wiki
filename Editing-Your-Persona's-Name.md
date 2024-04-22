@@ -1,6 +1,6 @@
 # **Editing Your Persona's Name**
 
-Like any person, your persona's name is important to them. Keep reading to learn how to give them one.
+Like any person, your persona's name is important to them. Keep reading to learn what your persona's name means in SEIFER and how to give your persona one.
 
 ## **What's in the Name?**
 

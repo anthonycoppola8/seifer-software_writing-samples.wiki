@@ -49,7 +49,7 @@ In the prompt, there are four areas you can fill in for each individual memory:
 
 See the following example of a single memory with enough content:
 
-##### MEMORIES EXAMPLE:
+## **Writing Example**
 
 ![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/767e271b-6db9-4c29-817a-45253b66543d)
 

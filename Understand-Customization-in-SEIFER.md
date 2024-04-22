@@ -25,9 +25,11 @@ See the following table to understand how your digital files, knowledge, and bas
 
 ## **How Your Files Refine** 
 
-Each added input compounds, meaning refinement of your persona. See the following tables to see  appearance and animations, and voice and speech patterns to understand this concept:
+Each added input compounds, meaning refinement of your persona. See the following tables to see the basic refinement process of a persona's appearance and animations, and voice and speech patterns to understand this concept.
 
 ### **Table: Refinement of Appearance and Animations**
+
+See the basic refinement process of a persona's appearance and animations using the total uploaded images and videos:
 
 | Upload Order | Input | Appearance and Animation |
 |:--------------:|-------|--------------------------|
@@ -36,6 +38,8 @@ Each added input compounds, meaning refinement of your persona. See the followin
 |3| Video A | Average of Image A and B, and Video A|
 
 ### **Table: Refinement of Voice and Speech Patterns**
+
+See the basic refinement process of a persona's voice and speech patterns using the total uploaded videos and sound files:
 
 | Upload Order | Input | Voice and Speech Patterns |
 |:--------------:|-------|--------------------------|
@@ -51,9 +55,13 @@ Refinement of a persona's mind is a little different. It is achieved in two ways
 * Written information
 * Automatic learning
 
-Writing information about past events is how you teach your persona about itself. This information compounds. Through conversations is how your persona automatically learns, stacking information on top of what it already knows. In either case, information old and new can be manifested by your persona in future conversations. See the following table for how information refines your persona's mind:
+Writing information about past events is how you teach your persona about itself. This information compounds. Through conversations is how your persona automatically learns, stacking information on top of what it already knows. In either case, information old and new can be manifested by your persona in future conversations. 
 
-| Written Information (Past Event) | Automatic Learning | Future Conversation Output |
+### **Table: New Information Influences Future Conversations**
+
+See the following table for how new information refines your persona's mind:
+
+| Written Information (Memory) | Automatic Learning | Future Conversation Output |
 |----------------------------------|--------------------|----------------------------|
 |"Before we broke up, we bought a puppy named Lady." | SEIFER: He showed me Lady during our conversation. She is not a puppy anymore. | Your persona asks you, "How old is Lady, again?" |
 

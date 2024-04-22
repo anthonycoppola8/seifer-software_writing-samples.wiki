@@ -1,6 +1,5 @@
 
-![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/99b7b06c-e004-42c0-805e-a32daff2f0ce)
-
+![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/e6ee9328-11e0-46f3-969b-fc1c3dad63d4)
 
 
 # **Welcome to the SEIFER Software wiki!**

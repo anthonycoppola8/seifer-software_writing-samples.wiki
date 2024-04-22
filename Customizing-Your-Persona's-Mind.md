@@ -74,7 +74,7 @@ For the **Significance** area, there are three acceptable answers:
 
 For example, if proposing to your partner was one of greatest memories you shared together, then type **HIGH** in the **Significance** area. If nothing is provided in this area, then SEIFER will assume the **Significance** of the memory is **LOW**. If the **Significance** for a memory is marked as **HIGH**, then that means is your persona will be more likely to bring it up in a conversation than events that are marked as **LOW** in **Significance**.  
 
-> NOTE: SEIFER saves all your changes automatically.
+> NOTE: SEIFER saves all your writing changes automatically.
 
 ***
 

@@ -53,6 +53,8 @@ To further shape your persona's mind, SEIFER intelligently makes inferences from
 
 SEIFER may take these words and apply them to your persona's personality _independent of the memory being told_ to create even more realistic, personalized conversations for you.
 
+#### Address Each Prompt
+
 In the prompt, there are four areas you can fill in for each individual memory:
 * EVENT
 * SUMMARY
@@ -61,7 +63,7 @@ In the prompt, there are four areas you can fill in for each individual memory:
 
 **Event**, **Summary**, and **Emotions experienced** are subjective; you may write whatever you want in these areas. You can leave any of them blank, but it is best practice to provide SEIFER as much context as possible so that your persona sounds coherent when describing the event. 
 
->TIP: If you want your persona to know about a memory in depth, so that you can talk about it to them in greater detail, you will want to include many more details in the **Summary** area. 
+>TIP: If you want your persona to know about a memory in depth, so that you can talk about it to them in greater detail, you will want to include as many details as you can about the memory in the **Summary** area. 
 
 >TIP: If you are struggling, a good trick is to use the five senses as a guide to provide a greater portrait of a memory. Another good trick is to use backstory, providing context to the memory. Why was the event experienced? What elements of the past led to this moment or influenced it to happen?
 

@@ -26,9 +26,9 @@ SEIFER lets you upload files straight from your device. You can upload only one 
 
 4. Select the file from your device.
 
-> NOTE: SEIFER may ask you questions if the file you uploaded includes multiple people. Answer the questions as accurate as you can so that SEIFER learns from the person you wish to create.
+> NOTE: SEIFER may ask you questions if the file you upload includes multiple people. Answer the questions as accurately as you can so that SEIFER learns from the person you wish to create.
 
-> NOTE: If the file was a video with sound of people speaking or a sound file, SEIFER will ask you to identify the voice of the person you wish to create.
+> NOTE: If the file you upload is a video with sound of people speaking or a sound file, SEIFER will ask you to identify the voice of the person you wish to create.
 
 5. If the file you uploaded was an image or video, **Undo** or **Confirm** changes in appearance. If it was a video or sound file, select your new persona's head to get a sample voice audio and **Undo** or **Confirm** changes in voice.
 

@@ -43,7 +43,9 @@ Each added input compounds, meaning refinement of your persona. See the followin
 |2| Video B | Average of Video A & B|
 |3| Sound A | Average of Video A and B, and Sound A|
 
-### **How Your Persona's Mind Refines**
+*** 
+
+## **How Your Persona's Mind Refines**
 
 Refinement of a persona's mind is a little different. It is achieved in two ways:
 * Written information

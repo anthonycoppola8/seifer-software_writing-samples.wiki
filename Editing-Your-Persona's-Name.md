@@ -1,4 +1,4 @@
-# **Customizing Your Persona's Name**
+# **Editing Your Persona's Name**
 
 Like any person, your persona's name is important to them. Keep reading to learn how to give them one.
 

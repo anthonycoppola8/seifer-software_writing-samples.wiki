@@ -2,6 +2,8 @@
 
 Using all those personal images and videos you refuse to delete, SEIFER lets you build a persona to recreate your ex's appearance and animations, and voice and speech patterns with the goal of making the persona indistinguishable from your ex for a realistic simulation.
 
+***
+
 ## **Uploading Files**
 
 SEIFER lets you upload files straight from your device. You can upload:
@@ -29,7 +31,7 @@ SEIFER lets you upload files straight from your device. You can upload:
 
 6. Repeat steps for another file.
 
-
+***
 
 See also:
 *Creating and Changing Your Persona's Name

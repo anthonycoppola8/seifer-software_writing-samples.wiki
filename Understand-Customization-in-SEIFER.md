@@ -35,7 +35,7 @@ See the basic refinement process of a persona's appearance and animations using 
 |:--------------:|-------|--------------------------|
 |1| Image A | Average of Image A |
 |2| Image B | Average of Image A & B|
-|3| Video A | Average of Image A and B, and Video A|
+|3| Video A | Average of Image A & B, & Video A|
 
 ### **Table: Refinement of Voice and Speech Patterns**
 
@@ -45,7 +45,7 @@ See the basic refinement process of a persona's voice and speech patterns using 
 |:--------------:|-------|--------------------------|
 |1| Video A | Average of Video A |
 |2| Video B | Average of Video A & B|
-|3| Sound A | Average of Video A and B, and Sound A|
+|3| Sound A | Average of Video A & B, & Sound A|
 
 *** 
 

@@ -14,7 +14,7 @@ SEIFER has two core features that you, the user, may interact with:
 1. Customization
 1. Conversations
 
-Customization must come first. That's because it is unlikely that you are here to have a conversation with a generic A.I. (Right?)
+To use SEIFER successfully, customization must come first. That's because it is unlikely that you are here to have a conversation with a generic A.I. (Right?)
 
 Your inputs, or customization items, shape the appearance and animations, voice and speech patterns, and mind of SEIFER's base A.I. to create an intelligent digital copy of your ex, or "persona." With each input you make, you refine your persona with the goal of recreating your ex to precision. Through conversations, you can interact with your persona to experiment with your customizations and achieve the simulation of the continuation of your relationship with —  this time with the power to take it in any direction you want.
 
@@ -23,7 +23,7 @@ Your inputs, or customization items, shape the appearance and animations, voice 
 If you are brand new to SEIFER, learn about customization here before beginning:
 * [Understand Customization in SEIFER](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Understand-Customization-in-SEIFER#understand-customization-in-seifer)
 
-Ready to customize and have a conversation? See: 
+For customization procedures and having conversations, see: 
 * [Customizing with Files](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-with-Files#customizing-with-files)
 * [Customizing Your Persona's Mind](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#customizing-your-personas-mind)
 * [Having Conversations](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Having-Conversations#having-conversations)

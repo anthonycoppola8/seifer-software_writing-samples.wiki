@@ -30,7 +30,7 @@ Each added input compounds, meaning refinement of your persona. See the followin
 ### **How Appearance and Animations Refine**
 
 | Upload Order | Input | Appearance and Animation |
-|--------------|-------|--------------------------|
+|:--------------:|-------|--------------------------|
 |1| Image A | Average of Image A |
 |2| Image B | Average of Image A & B|
 |3| Video A | Average of Image A and B, and Video A|
@@ -38,7 +38,7 @@ Each added input compounds, meaning refinement of your persona. See the followin
 ### **How Voice and Speech Patterns Refine**
 
 | Upload Order | Input | Voice and Speech Patterns |
-|--------------|-------|--------------------------|
+|:--------------:|-------|--------------------------|
 |1| Video A | Average of Video A |
 |2| Video B | Average of Video A & B|
 |3| Sound A | Average of Video A and B, and Sound A|

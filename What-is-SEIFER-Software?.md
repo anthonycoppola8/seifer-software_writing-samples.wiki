@@ -6,7 +6,7 @@ SEIFER is an (fictitious) application software that lets you integrate your pers
 
 ## **Two Core Features**
 
-SEIFER has two core features that you, the user, interacts with:
+SEIFER has two core features that you, the user, may interact with:
 1. Customization
 1. Conversations
 

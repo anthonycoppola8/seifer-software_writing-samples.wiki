@@ -4,9 +4,9 @@ With all those personal images and videos you refuse to delete, SEIFER lets you 
 
 ***
 
-## **Uploading Files**
+## **Upload a File**
 
-SEIFER lets you upload files straight from your device. You can upload:
+SEIFER lets you upload files straight from your device. You can upload only one at a time; this is intentional to give you a chance to confirm or undo changes to your persona. You can upload:
 * Images
 * Videos
 * Sound files
@@ -25,7 +25,12 @@ SEIFER lets you upload files straight from your device. You can upload:
 > NOTE: You can upload only one file at a time. This is intentional so that you can see the changes that are made with each file.
 
 4. Select the file from your device.
-5. If the file you uploaded was an image or video, **Undo** or **Confirm** changes.
+
+> NOTE: SEIFER may ask you questions if the file you uploaded includes multiple people. Answer the questions as accurate as you can so that SEIFER learns from the person you wish to create.
+
+> NOTE: If the file was a video with sound of people speaking or a sound file, SEIFER will ask you to identify the voice of the person you wish to create.
+
+5. If the file you uploaded was an image or video, **Undo** or **Confirm** changes in appearance. If it was a video or sound file, select your new persona's head to get a sample voice audio and **Undo** or **Confirm** changes in voice.
 
 ![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/3bcfcd3d-1b20-4081-9bd9-c52f115db4eb)
 

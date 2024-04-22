@@ -1,9 +1,11 @@
 # **Customizing Your Persona's Mind**
 
-You need to customize your persona's mind so that they feel like you are talking to the actual person (that you have in mind). This sounds complicated. But don't worry! Refinement, or perfecting your persona in increments, is part of the experience. If you have basic writing skills and some memories of your ex, SEIFER makes it easy to start shaping the mind of your persona with its base emotional intelligence and A.I. Keep reading to learn how to access the mind and strategies you can employ in populating your persona's mind.
+You need to customize your persona's mind so that they feel like you are talking to the actual person... that you have in mind. This sounds complicated. But don't worry! Refinement, or perfecting your persona in increments, is part of the experience. 
+
+If you have basic writing skills and some memories of and/or about your ex, SEIFER makes it easy to start shaping the mind of your persona with its base emotional intelligence and A.I. Keep reading to learn how to access the mind and strategies you can employ in populating your persona's mind.
 
 As mentioned, to successfully customize your persona's mind, you will need: 
-* Knowledge of past events with and about your ex 
+* Knowledge of past events with and/or about your ex 
 * Basic writing skills
 
 In this article:
@@ -17,7 +19,7 @@ In this article:
 
 ## **How to Write Your Persona's Mind**
 
-Customizing your persona's mind is the same as writing information into your persona's mind. To do this, you need to access the writing interface. From there, you need to select an intellectual category that you wish to edit.
+To customize your persona's mind, you must write about memories or past events in writing interface.
 
 ### **Accessing the Writing Interface**
 

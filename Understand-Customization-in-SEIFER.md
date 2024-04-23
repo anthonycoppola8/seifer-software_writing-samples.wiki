@@ -1,6 +1,14 @@
 # **Understand Customization in SEIFER**
 
-If you wish to create your ex as a persona, an A.I.-powered, digital version, you must understand how customization works in SEIFER. You have the power to recreate your ex's appearance and animations, voice and speech patterns, and mind, with the goal of having a relationship simulation that feels as authentic as possible.
+If you wish to create your ex as a persona and then have conversations with them that are based in realism, you must understand how customization works in SEIFER. 
+
+You can customize three elements of a persona:
+
+* **Physical**: appearance and animations
+* **Vocal**: voice and speech patterns
+* **Intellectual**: mind
+
+Keep reading to learn how each customization element works with an example at the end.
 
 ***
 
@@ -20,6 +28,9 @@ See the following table to understand how your files, memories, and basic writin
 | Appearance and Animations| Images and Video files|
 | Voice and Speech Patterns| Video and Sound files|
 | Mind | Written information (memories)|
+
+
+To create the most realistic copy of your ex, you must add as many files and written information as possible to your persona. The process of accumulating files and written information to create the most realistic copy of your ex is called **refinement**.
 
 ***
 
@@ -55,7 +66,12 @@ Refinement of a persona's mind is a little different. It is achieved in two ways
 * Written information
 * Automatic learning
 
-Writing information about past events is how you teach your persona about itself. This information "stacks." Through conversations is how your persona automatically learns, stacking information on top of what it already knows. In either case, information old and new can be manifested by your persona in future conversations. 
+Writing information about past events, or memories, is how you teach your persona about themself and shape their personality. This information "stacks." 
+
+Through conversations, your persona automatically learns from whatever topic is being discussed, stacking information on top of what it already knows. 
+
+In either case, your persona filters through information both old and new in any given conversation you have with them.
+
 
 ### **Table: New Information Influences Future Conversations**
 
@@ -73,7 +89,10 @@ The following example shows the before and after of a persona's appearance after
 
 ![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/673c43b6-7f3d-48ab-9306-ebc752aa9aa1)
 
-Note that the persona in this example, before refinement, had only three total files integrated. This is an example of small sample size, where one added image or video can dramatically refine the persona's appearance. Therefore, the more files that have been added, the less dramatic a change will be. 
+This change is considered dramatic, as the second image appears much more refined from only one file. That is because the persona in this example has had only three files integrated previously.
+ 
+With a small sample size, one added image or video can dramatically refine your persona's appearance. Therefore, the more files that have been added and confirmed previously, the smaller the change will be when a new file is added.
+
 
 ***
 

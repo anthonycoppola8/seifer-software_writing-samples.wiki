@@ -1,6 +1,6 @@
 # **Understand Customization in SEIFER**
 
-If you wish to create your ex as a persona and then have conversations with them that are based in realism, you must understand how customization works in SEIFER. 
+To have conversations with your persona that feel exactly like you are talking to your ex, you must understand how customization works in SEIFER. 
 
 You can customize three elements of a persona:
 
@@ -89,7 +89,7 @@ The following example shows the before and after of a persona's appearance after
 
 ![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/673c43b6-7f3d-48ab-9306-ebc752aa9aa1)
 
-This change is considered dramatic, as the second image appears much more refined from only one file. That is because the persona in this example has had only three files integrated previously.
+This change is considered dramatic, as the second image appears much more refined than the first due to uploading a single file. That is because the persona in this example has had only three files integrated previously.
  
 With a small sample size, one added image or video can dramatically refine your persona's appearance. Therefore, the more files that have been added and confirmed previously, the smaller the change will be when a new file is added.
 

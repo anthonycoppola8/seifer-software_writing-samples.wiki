@@ -22,15 +22,13 @@ SEIFER lets you upload files straight from your device. You can upload only one 
 ![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/3b433b18-962a-4387-85d6-2c69055582f6)
 
 
-> NOTE: You can upload only one file at a time. This is intentional so that you can see the changes that are made with each file.
-
 4. Select the file from your device.
+
+> NOTE: You can upload only one file at a time.
 
 > NOTE: SEIFER may ask you questions if the file you upload includes multiple people. Answer the questions as accurately as you can so that SEIFER learns from the person you wish to create.
 
-> NOTE: If the file you upload is a video with sound of people speaking or a sound file, SEIFER will ask you to identify the voice of the person you wish to create.
-
-5. If the file you uploaded was an image or video, **Undo** or **Confirm** changes in appearance. If it was a video or sound file, select your new persona's head to get a sample voice audio and **Undo** or **Confirm** changes in voice.
+5. If the file you uploaded was an image, **Undo** or **Confirm** changes in your persona’s appearance. If it was a video or sound file, select your **new persona’s head** to get a sample animation and/or voice audio and **Undo** or **Confirm** changes.
 
 ![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/3bcfcd3d-1b20-4081-9bd9-c52f115db4eb)
 

@@ -2,7 +2,7 @@
 
 Since you can upload only one file at a time, you may remove any single file that you added. 
 
->WARNING: While removing **_recent_** files is expected toward refining your persona, removing **_old_** files is not recommended. All your changes compound. This means that undoing a change from a while ago can dramatically alter your persona.
+>WARNING: While removing **_recent_** files is expected toward refining your persona, removing **_old_** files is not recommended. All your files compound. This means that removing a file that you uploaded a while ago can dramatically alter your persona.
 
 ## **Why Remove a File?**
 

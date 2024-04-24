@@ -4,7 +4,9 @@
 
 **Could I get into legal trouble using SEIFER Software?**
 
-SEIFER Software by Dystopian Works, Inc. is fictional (you cannot use it). Otherwise, it would most likely be highly illegal and a violation of privacy. Fun fact: SEIFER is an A.I. antagonist in _HAIR_, a screenplay by Anthony Coppola (the guy who also wrote this entire user guide) which the author adopted as a concept to creatively construct a software technical writing portfolio for potential employers (you). I hope the effort involved to make up this product and its user guide impresses you!
+SEIFER Software by Dystopian Works, Inc. is fictional (you cannot use it). Otherwise, it would most likely be highly illegal and a violation of privacy. Fun fact: SEIFER is an A.I. antagonist in _HAIR_, a screenplay by Anthony Coppola (the guy who also wrote this entire user guide) which the author adopted as a concept to creatively construct a software technical writing portfolio for potential employers (you). 
+
+I hope the amount of effort that was exerted to invent this product and its user guide impresses you!
 
 **Which type of files are the most important for customization?**
 

@@ -8,7 +8,7 @@ SEIFER Software is fictional (you cannot use it). Otherwise, it would most likel
 
 **Which type of files are the most important for customization?**
 
-It is best practice to upload as many media files as you can toward refining your persona. However, since the goal of SEIFER is to have realistic conversations, you will likely upload more videos and sound files than images.
+It is best practice to upload as many media files as you can toward refining your persona. However, since the goal of SEIFER is to have realistic conversations, you will likely find yourself uploading more videos and sound files than images.
 
 **What if I have a lot of images but only have a few video and sound files?**
 

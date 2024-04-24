@@ -16,13 +16,13 @@ It is best practice to upload as many media files as you can toward refining you
 
 SEIFER is accommodating to users who have few video and sound files. Upload as many images as you can as an alternative to videos and sound files. SEIFER will intelligently use the images to provide animation and sound during conversations.
 
-**Can I undo changes that I made a long time ago?**
+**Can I delete files that I uploaded a long time ago?**
 
-You can undo specific changes in your persona. 
+Since you are allowed to only upload one file at a time, you can undo any specific changes in your persona. 
 
 >WARNING: While undoing **_recent_** changes is expected toward refining your persona, undoing **_old_** changes is not recommended. All your changes compound. This means that undoing a change from a while ago can dramatically alter your persona.
 
-To undo any change, go to **File** > **Changes History**. Select a change in the list based on the date that it was added. Select **Delete**. 
+To undo any file, go to **File** > **Changes History**. Select a change in the list based on the date that it was added. Select **Delete**. 
 
 
 

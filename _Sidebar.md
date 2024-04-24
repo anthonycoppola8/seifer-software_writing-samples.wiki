@@ -1,5 +1,8 @@
 # Table of Contents
 **User Guide**
+
+* [FAQ](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/SEIFER-FAQ#frequently-asked-questions)
+* [Glossary](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/The-SEIFER-Glossary#the-seifer-glossary)
 1. [What is SEIFER Software?](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/What-is-SEIFER-Software%3F#what-is-seifer-software)
     * [The Two Core Features](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/What-is-SEIFER-Software%3F#the-two-core-features)
 2. [Understand Customization in SEIFER](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Understand-Customization-in-SEIFER#understand-customization-in-seifer)
@@ -21,4 +24,3 @@
 7. [Best Strategy for Using SEIFER: the SEIFER Loop](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Best-Strategy-for-Using-SEIFER:-the-SEIFER-Loop#best-strategy-for-using-seifer-the-seifer-loop) 
     * [The SEIFER Loop Steps](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Best-Strategy-for-Using-SEIFER:-the-SEIFER-Loop#the-seifer-loop-steps)
     * [Example SEIFER Loop: Carl and Carly](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Best-Strategy-for-Using-SEIFER:-the-SEIFER-Loop#example-seifer-loop-carl-and-carly)
-8. [The SEIFER Glossary](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/The-SEIFER-Glossary#the-seifer-glossary)

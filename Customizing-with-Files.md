@@ -11,7 +11,7 @@ SEIFER lets you upload files straight from your device. You can upload only one 
 * Videos
 * Sound files
 
-> NOTE: SEIFER accepts all types of image, video, and sound files.
+> NOTE: SEIFER accepts all types of media files.
 
 **Follow these steps to upload a file:**
 

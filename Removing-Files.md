@@ -1,4 +1,4 @@
-#** Removing Files**
+# **Removing Files**
 
 Since you can upload only one file at a time, you may delete any single file that you added. 
 

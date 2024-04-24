@@ -2,7 +2,7 @@
 **User Guide**
 
 * [FAQ](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/SEIFER-FAQ#frequently-asked-questions)
-* [Glossary](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/The-SEIFER-Glossary#the-seifer-glossary)
+* [Glossary](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Glossary#glossary)
 1. [What is SEIFER Software?](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/What-is-SEIFER-Software%3F#what-is-seifer-software)
     * [The Two Core Features](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/What-is-SEIFER-Software%3F#the-two-core-features)
 2. [Understand Customization in SEIFER](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Understand-Customization-in-SEIFER#understand-customization-in-seifer)

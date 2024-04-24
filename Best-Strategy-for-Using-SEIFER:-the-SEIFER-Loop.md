@@ -1,4 +1,4 @@
-# Best Strategy for Using SEIFER: the SEIFER Loop
+# **Best Strategy for Using SEIFER: the SEIFER Loop**
 
 To simulate the continuation of your relationship with your ex, you need to create a persona that matches their appearance, animations, voice, speech patterns, and mind to the point of near perfection. 
 

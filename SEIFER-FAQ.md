@@ -2,7 +2,7 @@
 
 **Could I get into legal trouble using SEIFER Software?**
 
-SEIFER Software is fictional (you cannot use it). Otherwise, it would most likely be highly illegal and a violation of privacy. Fun fact: SEIFER is an A.I. antagonist in _HAIR_, a screenplay by Anthony Coppola (the guy who also wrote this entire user guide) adopted to creatively construct a software technical writing portfolio for potential employers (you). Thanks for reading!
+SEIFER Software is fictional (you cannot use it). Otherwise, it would most likely be highly illegal and a violation of privacy. Fun fact: SEIFER is an A.I. antagonist in _HAIR_, a screenplay by Anthony Coppola (the guy who also wrote this entire user guide) adopted to creatively construct a software technical writing portfolio for potential employers (you). I hope you're impressed!
 
 **Which type of files are the most important for customization?**
 

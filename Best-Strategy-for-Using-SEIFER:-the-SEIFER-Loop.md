@@ -8,7 +8,7 @@ Keep reading to learn how to use the SEIFER Loop. Also see an example use case a
 
 ***
 
-## **Use the SEIFER Loop**
+## **The SEIFER Loop Steps**
 
 The SEIFER Loop makes sure that each small customization change you make is meaningful and constructive in the creation of your persona. It is also the simplest strategy to apply. It goes like this: 
 

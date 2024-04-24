@@ -12,7 +12,7 @@ After having a conversation with your persona to test your recent changes, you m
 
 Follow these steps to remove a file:
 
-1. From the Menu, select **File**
+1. From the Menu, select **File**.
 2. Select **Files Upload History**. A list of your upload history will appear with their respective upload dates.
 
 ![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/cb97fb42-ce31-4313-903c-fe1a49a4fa2d)

@@ -1,0 +1,17 @@
+# **Frequently Asked Questions**
+
+**Could I get into legal trouble using SEIFER Software?**
+
+SEIFER Software is fictional (you cannot use it). Otherwise, it would most likely be highly illegal and a violation of privacy. Fun fact: SEIFER is an A.I. antagonist in _HAIR_, a screenplay by Anthony Coppola (the guy who also wrote this entire user guide) adopted to creatively construct a software technical writing portfolio for potential employers (you). Thanks for reading!
+
+**Which type of files are the most important for customization?**
+
+You should upload as many files of any kind as you can toward refining your persona. However, since the goal of SEIFER is to have realistic conversations, you will likely upload more videos and sound files than images.
+
+**What if I have a lot of images but only have a few video and sound files?**
+
+SEIFER is accommodating to users who have few video and sound files. Upload as many images as you can as an alternative to videos and sound files. SEIFER will intelligently use the images to provide animation and sound during conversations.
+
+
+
+

@@ -1,6 +1,6 @@
-# **The SEIFER Glossary**
+# **Glossary**
 
-See the following terms used across SEIFER documentation and within the software and the definitions of each.
+See the following terms used across SEIFER Software documentation and within the software and their definitions.
 
 ***
 

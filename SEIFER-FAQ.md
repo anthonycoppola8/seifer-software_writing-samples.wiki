@@ -6,7 +6,7 @@
 
 SEIFER Software by Dystopian Works, Inc. is fictional (you cannot use it). Otherwise, it would most likely be highly illegal and a violation of privacy. Fun fact: SEIFER is an A.I. antagonist in _HAIR_, a screenplay by Anthony Coppola (the guy who also wrote this entire user guide) which the author adopted as a concept to creatively construct a software technical writing portfolio for potential employers (you). 
 
-I hope the amount of effort that was exerted to invent this product and its user guide impresses you!
+I hope the amount of effort that was exerted in inventing this software product and writing its user guide impresses you!
 
 **Which type of files are the most important for customization?**
 
@@ -16,6 +16,13 @@ It is best practice to upload as many media files as you can toward refining you
 
 SEIFER is accommodating to users who have few video and sound files. Upload as many images as you can as an alternative to videos and sound files. SEIFER will intelligently use the images to provide animation and sound during conversations.
 
+**Can I undo changes that I made a long time ago?**
+
+You can undo specific changes in your persona. 
+
+>WARNING: While undoing **_recent_** changes is expected toward refining your persona, undoing **_old_** changes is not recommended. All your changes compound. This means that undoing a change from a while ago can dramatically alter your persona.
+
+To undo any change, go to **File** > **Changes History**. Select a change in the list based on the date that it was added. Select **Delete**. 
 
 
 

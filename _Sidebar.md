@@ -18,4 +18,7 @@
 6. [Having Conversations](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Having-Conversations#having-conversations)
     * [Begin a Conversation](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Having-Conversations#begin-a-conversation)
     * [End a Conversation](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Having-Conversations#end-a-conversation)
-7. [The SEIFER Glossary](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/The-SEIFER-Glossary#the-seifer-glossary)
+7. [Best Strategy for Using SEIFER: the SEIFER Loop](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Best-Strategy-for-Using-SEIFER:-the-SEIFER-Loop#best-strategy-for-using-seifer-the-seifer-loop) 
+    * [The SEIFER Loop Steps](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Best-Strategy-for-Using-SEIFER:-the-SEIFER-Loop#the-seifer-loop-steps)
+    * [Example SEIFER Loop: Carl and Carly](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Best-Strategy-for-Using-SEIFER:-the-SEIFER-Loop#example-seifer-loop-carl-and-carly)
+8. [The SEIFER Glossary](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/The-SEIFER-Glossary#the-seifer-glossary)

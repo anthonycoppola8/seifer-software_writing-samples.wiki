@@ -22,7 +22,7 @@ Since you are allowed to only upload one file at a time, you can undo any specif
 
 >WARNING: While undoing **_recent_** changes is expected toward refining your persona, undoing **_old_** changes is not recommended. All your changes compound. This means that undoing a change from a while ago can dramatically alter your persona.
 
-To undo any file, go to **File** > **Changes History**. Select a change in the list based on the date that it was added. Select **Delete**. 
+To undo any file, go to **File** > **Files Upload History**. Select a file in the list based on the date that it was added. Select **Delete**. 
 
 
 

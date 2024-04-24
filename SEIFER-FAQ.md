@@ -18,7 +18,7 @@ SEIFER is accommodating to users who have few video and sound files. Upload as m
 
 **Can I delete files that I uploaded a long time ago?**
 
-Since you are allowed to only upload one file at a time, you can undo any specific changes in your persona. 
+Since you are allowed to only upload one file at a time, you can undo any specific file uploaded in the past and, therefore, the change it effected in your persona. 
 
 >WARNING: While undoing **_recent_** changes is expected toward refining your persona, undoing **_old_** changes is not recommended. All your changes compound. This means that undoing a change from a while ago can dramatically alter your persona.
 

@@ -39,9 +39,10 @@ Carl has several files and memories that he has yet to use. He is ready to make 
 
 Furthermore, Carly laughs at something she should not have: Carl was talking about the memory he had just written into Carly’s mind—of how he saved her from a school bus running her over. (This was **not** a laughing matter.)
 
-**_Assess the changes_**: After this conversation, Carl understands that he needs to make two changes. He needs to first remove the video he uploaded. He realizes that the video quality was low, making Carly’s laugh unlike hers. 
+**_Assess the changes_**: After this conversation, Carl understands that he needs to make two changes:
 
-He then needs to edit the memory he just wrote which caused Carly to laugh inappropriately.
+* Remove the most recent video he uploaded 
+* Edit the most recent memory he wrote
 
 **_Upload a file (start of new loop)_**: Carl removes the video and replaces it with another one which has higher quality footage of Carly laughing. (He deletes the other video on his device as it is no longer useful to him.)
 

@@ -19,7 +19,7 @@ The SEIFER Loop makes sure that each small customization change you make is mean
 5. Repeat steps
 
 
-![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/a31c2b95-b46a-446c-becf-b0b90ffa2d4e)
+![image](https://github.com/anthonycoppola8/seifer-software_writing-samples/assets/153696395/1924c03c-9b8c-41b6-b715-70a20d927eb0)
 
 
 

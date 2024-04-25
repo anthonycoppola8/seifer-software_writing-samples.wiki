@@ -1,12 +1,12 @@
 # **Understand Customization in SEIFER**
 
-To have conversations with your persona that feel exactly like you are talking to your ex, you must understand how customization works in SEIFER. 
+To have a conversation with your persona that feels like you are to your real-life ex, you must understand how customization of a persona works. 
 
 You can customize three elements of a persona:
 
-* **Physical**: appearance and animations
-* **Vocal**: voice and speech patterns
-* **Intellectual**: mind
+* **Physical**: Appearance and Animations
+* **Vocal**: Voice and Speech patterns
+* **Intellectual**: Mind
 
 Keep reading to learn how each customization element works with an example at the end.
 
@@ -25,7 +25,7 @@ See the following table to understand how your files, memories, and basic writin
 
 | Customization Type | Inputs Required |
 |--------------------|------------|
-| Appearance and Animations| Images and Video files|
+| Appearance and Animations| Image and Video files|
 | Voice and Speech Patterns| Video and Sound files|
 | Mind | Written information (memories)|
 
@@ -42,7 +42,7 @@ Each added input compounds, meaning refinement of your persona. See the followin
 
 See the basic refinement process of a persona's appearance and animations using the total uploaded images and videos:
 
-| Upload Order | Input | Appearance and Animation |
+| Upload Order | Input | Appearance and Animations |
 |:--------------:|-------|--------------------------|
 |1| Image A | Average of Image A |
 |2| Image B | Average of Image A & B|
@@ -99,6 +99,7 @@ With a small sample size, one added image or video can dramatically refine your 
 See also:
 * [Customizing with Files](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-with-Files#customizing-with-files)
 * [Customizing Your Persona's Mind](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#customizing-your-personas-mind)
+* [Best Strategy for Using SEIFER: the SEIFER Loop](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Best-Strategy-for-Using-SEIFER:-the-SEIFER-Loop#best-strategy-for-using-seifer-the-seifer-loop)
 
  
 

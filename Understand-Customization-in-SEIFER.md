@@ -96,7 +96,8 @@ With a small sample size, one added image or video can dramatically refine your 
 
 ***
 
-See also:
+### See also
+
 * [Customizing with Files](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-with-Files#customizing-with-files)
 * [Customizing Your Persona's Mind](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#customizing-your-personas-mind)
 * [Best Strategy for Using SEIFER: the SEIFER Loop](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Best-Strategy-for-Using-SEIFER:-the-SEIFER-Loop#best-strategy-for-using-seifer-the-seifer-loop)

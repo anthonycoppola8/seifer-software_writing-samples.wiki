@@ -1,6 +1,6 @@
 # **Having Conversations**
 
-Once you do some customizing of your persona's appearance and mind, you can have begin having conversations with your persona. With conversations, the goal is the following two things:
+Once you do some customizing of your persona's appearance and mind, you can begin having conversations with your persona. With conversations, the goal is the following:
 
 1. Experiment with the changes you make in your persona's appearance and animations, voice and speech patterns, and mind.
 

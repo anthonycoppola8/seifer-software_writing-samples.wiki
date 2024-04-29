@@ -37,6 +37,7 @@ SEIFER lets you upload files straight from your device. You can upload only one 
 
 ***
 
-See also:
+### See also
+
 * [Editing Your Persona's Name](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Editing-Your-Persona's-Name#editing-your-personas-name)
 * [Customizing Your Persona's Mind](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-Your-Persona's-Mind#customizing-your-personas-mind)

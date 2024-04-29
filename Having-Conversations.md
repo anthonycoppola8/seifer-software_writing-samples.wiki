@@ -28,7 +28,7 @@ At any point during a conversation, select **End Conversation** where **Start Co
 
 ***
 
-### See also:
+### See also
 
 * [Understand Customization in SEIFER](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Understand-Customization-in-SEIFER#understand-customization-in-seifer) (to learn more about refinement)
 * [Customizing with Files](https://github.com/anthonycoppola8/seifer-software_writing-samples/wiki/Customizing-with-Files#customizing-with-files)
